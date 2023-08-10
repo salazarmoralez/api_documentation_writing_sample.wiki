@@ -27,3 +27,10 @@ What can you do using the Stripe API?
 - Check balance in a credit card
 - ...
 
+## Balance
+You can use the balance request to check the balance credit card of certain account.
+
+`GET` operation is possible only for this request!
+endpoint for this operation:
+
+`**{{baseUrl}}/v1/balance`**
