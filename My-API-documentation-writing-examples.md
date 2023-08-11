@@ -1,5 +1,5 @@
 Welcome to the api_documentation_writing_sample wiki!
-# This is my technical writing portfolio
+This is my technical writing portfolio
 
 # Sample Stripe API documentation
 
@@ -34,6 +34,7 @@ You can use the balance request to check the balance credit card of certain acco
 endpoint for this operation:
 
 `**{{baseUrl}}/v1/balance`**
+#### Responses
 
 Responses will return standard code.
 
@@ -60,3 +61,6 @@ Response Code 200: OK
         }
     ]
 }`
+
+#### Parameters
+<parameter 1> - This is when you should use it. Type (string, integer, int32, JSON, etc), required (optional/mandatory), enter an example...
